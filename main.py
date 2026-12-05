@@ -5,6 +5,15 @@ Renders a single newspaper-style front page (PNG, 1024x1024) summing up
 the world news of Sunday 6 December 2026. Standard library only, no
 network at runtime: every story is baked into this file. Output is fully
 deterministic (fixed palette, fixed layout, no time or randomness).
+
+Stories on the page (lead first, then cards, then briefs):
+  - Pakistan mine attack, Balochistan (BBC)
+  - US F-16 down near the Strait of Hormuz (Wall Street Journal)
+  - Trump names Mike Waltz press secretary (Associated Press)
+  - Fujian tunnel truck fire (South China Morning Post)
+  - Papua unrest (Indonesian National Police)
+  - FIA Rallycross World Cup opens in Jakarta (FIA)
+  - Gambia votes (France 24)
 """
 
 import os
